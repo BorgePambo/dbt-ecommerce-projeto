@@ -1,0 +1,16 @@
+version: 2
+
+
+models:
+  - name: clientes
+    columns:
+      - name: email
+        tests:
+          - valid_email
+
+  - name: fct_pedidos
+    columns:
+      - name: subtotal
+        tests:
+          - valor_total_positivo
+       

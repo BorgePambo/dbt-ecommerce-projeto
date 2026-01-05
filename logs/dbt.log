@@ -1,0 +1,81 @@
+[0m18:11:01.762030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b33d16a7860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b33d325e0f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b33d2df2120>]}
+
+
+============================== 18:11:01.765704 | b32c573f-5545-4e49-aa8f-08aa23462bb7 ==============================
+[0m18:11:01.765704 [info ] [MainThread]: Running with dbt=1.11.2
+[0m18:11:01.766347 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'version_check': 'True', 'use_colors': 'True', 'profiles_dir': '/home/borge/.dbt', 'introspect': 'True', 'fail_fast': 'False', 'empty': 'None', 'warn_error': 'None', 'log_format': 'default', 'log_cache_events': 'False', 'invocation_command': 'dbt init ecommerce-dbt', 'log_path': 'logs', 'printer_width': '80', 'no_print': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'target_path': 'None', 'debug': 'False', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'indirect_selection': 'eager', 'quiet': 'False'}
+[0m18:11:26.609678 [debug] [MainThread]: Starter project path: /home/borge/Applications/dbt-ecommerce-proj/.myvenv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m18:11:26.613081 [info ] [MainThread]: 
+Your new dbt project "ecommerce_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:11:26.613550 [info ] [MainThread]: Setting up your profile.
+[0m18:11:29.600885 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:11:29.601405 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:11:29.601748 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:11:36.297896 [info ] [MainThread]: Profile ecommerce_dbt written to /home/borge/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:11:36.299813 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 34.600925, "process_in_blocks": "0", "process_kernel_time": 0.190624, "process_mem_max_rss": "123412", "process_out_blocks": "88", "process_user_time": 1.744011}
+[0m18:11:36.300930 [debug] [MainThread]: Command `dbt init` succeeded at 18:11:36.300701 after 34.60 seconds
+[0m18:11:36.301467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b33d1161a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b33cf09a810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b33cf94d730>]}
+[0m18:11:36.302057 [debug] [MainThread]: Flushing usage events
+[0m18:11:38.905451 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:26:45.484890 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7054f3324e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7054f5c69fd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7054f3944530>]}
+
+
+============================== 20:26:45.487662 | 44e7646b-484c-48c0-8c17-3d5717ece985 ==============================
+[0m20:26:45.487662 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:26:45.488209 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'log_format': 'default', 'fail_fast': 'False', 'version_check': 'True', 'target_path': 'None', 'quiet': 'False', 'debug': 'False', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'log_path': 'logs', 'write_json': 'True', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'printer_width': '80', 'introspect': 'True', 'warn_error': 'None', 'profiles_dir': '/home/borge/.dbt', 'static_parser': 'True'}
+[0m20:26:45.494094 [info ] [MainThread]: dbt version: 1.11.2
+[0m20:26:45.494402 [info ] [MainThread]: python version: 3.12.3
+[0m20:26:45.494633 [info ] [MainThread]: python path: /home/borge/Applications/dbt-ecommerce-proj/.myvenv/bin/python3
+[0m20:26:45.494840 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[0m20:26:45.629406 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:26:45.629760 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:26:45.629950 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:26:45.673803 [info ] [MainThread]: Using profiles dir at /home/borge/.dbt
+[0m20:26:45.674160 [info ] [MainThread]: Using profiles.yml file at /home/borge/.dbt/profiles.yml
+[0m20:26:45.674652 [info ] [MainThread]: Using dbt_project.yml file at /home/borge/Applications/dbt-ecommerce-proj/dbt_project.yml
+[0m20:26:45.674966 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m20:26:45.675554 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.2329748, "process_in_blocks": "0", "process_kernel_time": 0.143122, "process_mem_max_rss": "124676", "process_out_blocks": "16", "process_user_time": 1.116358}
+[0m20:26:45.675980 [debug] [MainThread]: Command `dbt debug` failed at 20:26:45.675902 after 0.23 seconds
+[0m20:26:45.676312 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7054f3b5daf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7054f1888c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7054f1ea2450>]}
+[0m20:26:45.676586 [debug] [MainThread]: Flushing usage events
+[0m20:26:46.258788 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:28:32.778796 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73dddc8853d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73dddd666960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73dddcb3ff50>]}
+
+
+============================== 20:28:32.783921 | 6b06cc01-0817-431e-a5da-891b9e1af509 ==============================
+[0m20:28:32.783921 [info ] [MainThread]: Running with dbt=1.11.2
+[0m20:28:32.784566 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'write_json': 'True', 'use_experimental_parser': 'False', 'use_colors': 'True', 'static_parser': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'log_format': 'default', 'fail_fast': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'quiet': 'False', 'log_cache_events': 'False', 'printer_width': '80', 'target_path': 'None', 'no_print': 'None', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': '/home/borge/.dbt', 'version_check': 'True', 'partial_parse': 'True'}
+[0m20:28:32.792650 [info ] [MainThread]: dbt version: 1.11.2
+[0m20:28:32.794416 [info ] [MainThread]: python version: 3.12.3
+[0m20:28:32.796041 [info ] [MainThread]: python path: /home/borge/Applications/dbt-ecommerce-proj/.myvenv/bin/python3
+[0m20:28:32.796953 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[0m20:28:32.953965 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:28:32.954329 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:28:32.954546 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:28:32.997057 [info ] [MainThread]: Using profiles dir at /home/borge/.dbt
+[0m20:28:32.997447 [info ] [MainThread]: Using profiles.yml file at /home/borge/.dbt/profiles.yml
+[0m20:28:32.997807 [info ] [MainThread]: Using dbt_project.yml file at /home/borge/Applications/dbt-ecommerce-proj/dbt_project.yml
+[0m20:28:32.998359 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m20:28:32.999066 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.26536998, "process_in_blocks": "0", "process_kernel_time": 0.14716, "process_mem_max_rss": "124700", "process_out_blocks": "16", "process_user_time": 1.18137}
+[0m20:28:32.999531 [debug] [MainThread]: Command `dbt debug` failed at 20:28:32.999456 after 0.27 seconds
+[0m20:28:32.999759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73dddca4b7a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73dddc3e6480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73dddad5a7b0>]}
+[0m20:28:32.999994 [debug] [MainThread]: Flushing usage events
+[0m20:28:33.609310 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,120 @@
+version: 2
+
+sources:
+  - name: raw_source
+    database: STORES
+    schema: RAW
+    tables:
+      - name: avaliacoes
+        columns:
+          - name: cliente_id
+            description: "Chave estrangeira para a tabela de clientes"
+            data_tests:
+              - not_null
+          - name: produto_id
+            description: "Chave estrangeira para a tabela de produtos"
+            data_tests:
+              - not_null
+          - name: nota
+            description: "Avaliação dada pelo cliente ao produto"
+          - name: comentario
+            description: "Comentário do cliente sobre o produto"
+          - name: data_avaliacao
+            description: "Data em que a avaliação foi feita"
+
+      - name: carrinho
+        columns:
+          - name: cliente_id
+            description: "Chave estrangeira para a tabela de clientes"
+            data_tests:
+              - not_null
+          - name: produto_id
+            description: "Chave estrangeira para a tabela de produtos"
+            data_tests:
+              - not_null
+          - name: quantidade
+            description: "Quantidade do produto no carrinho"
+          - name: data_adicionado
+            description: "Data em que o produto foi adicionado ao carrinho"
+
+      - name: categorias
+        columns:
+          - name: nome
+            description: "Nome da categoria"
+          - name: descricao
+            description: "Descrição da categoria"
+
+      - name: clientes
+        columns:
+          - name: nome
+            description: "Nome do cliente"
+          - name: email
+            description: "Email do cliente"
+          - name: telefone
+            description: "Telefone do cliente"
+          - name: endereco
+            description: "Endereço do cliente"
+
+      - name: pagamentos
+        columns:
+          - name: id
+            description: "Identificador único do pagamento"
+            data_tests:
+              - not_null
+          - name: pedidos_id
+            description: "Chave estrangeira para a tabela de pedidos"
+            data_tests:
+              - not_null
+          - name: valor
+          - name: metodo
+          - name: status
+          - name: data_pagamento
+
+      - name: pedidos
+        columns:
+          - name: cliente_id
+            description: "Chave estrangeira para a tabela de clientes"
+            data_tests:
+              - not_null
+          - name: data_pedido
+          - name: status
+
+      - name: itens_pedidos
+        columns:
+          - name: pedido_id
+            description: "Chave estrangeira para a tabela de pedidos"
+            data_tests:
+              - not_null
+          - name: produto_id
+            description: "Chave estrangeira para a tabela de produtos"
+            data_tests:
+              - not_null
+          - name: quantidade
+            description: "Quantidade do produto no pedido"
+          - name: preco_unitario
+            description: "Preço unitário do produto"
+          - name: subtotal
+            description: "Subtotal do item no pedido"
+
+      - name: produtos
+        columns:
+          - name: id
+            description: "Identificador único do produto"
+            data_tests:
+              - not_null
+          - name: nome
+            description: "Nome do produto"
+          - name: descricao
+            description: "Descrição do produto"
+          - name: categoria_id
+            description: "Chave estrangeira para a tabela de categorias"
+            data_tests:
+              - not_null
+          - name: preco
+            description: "Preço do produto"
+          - name: marca
+            description: "Marca do produto"
+          - name: estoque
+            description: "Quantidade em estoque do produto"
+          - name: data_cadastro
+            description: "Data em que o produto foi cadastrado no sistema"
